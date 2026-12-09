@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – LOGIN INTO AWS AND IMPLEMENT IDENTITY MANAGEMENT USING AMAZON IAM
-## Name           : Gopika S
-## Register number: 212225230082
+## Name           : SANTHIYA G
+## Register number: 212225230248
 
 ## AIM
 
